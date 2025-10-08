@@ -18,9 +18,9 @@ Inicialice su servicio
 ![img_2.png](img_2.png)
 
 ### Probar Servicio
-
+Reemplace el puerto, por el número de puerto donde haya iniciado su servicio.
 ```
-curl --location 'http://localhost:8081/provider/charge' \
+curl --location 'http://localhost:{{port}}/provider/charge' \
 --header 'Content-Type: application/json' \
 --data '{
 "transactionId": "tx-001",
